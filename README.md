@@ -12,4 +12,5 @@ My doctorate is in curriculum and instruction and my research has focused on onl
 - [llm-job-runtime](https://github.com/spaghettigus/llm-job-runtime): runs long AI jobs without losing one or charging anyone twice
 
 Let me know if you have anything you want to create: gus@surrealdente.com
+
 -Dillon Augustus Simmons, Ed.D.
