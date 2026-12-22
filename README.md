@@ -2,7 +2,7 @@ Hello there,
 I'm Gus.
 I built [RPGLMS](https://rpglms.com), a gamified learning platform for teachers and students.
 
-I'm its only engineer. AI coding agents wrote most of the code, and a script of mine reads every shell command before they can run it (they earned that).
+I'm its only engineer.
 
 My doctorate is in curriculum and instruction. I'm also Research and Development Coordinator and Instructor at Kansas State University's Rural Education Center, which doesn't own or endorse RPGLMS.
 
