@@ -12,3 +12,4 @@ My doctorate is in curriculum and instruction and my research has focused on onl
 - [llm-job-runtime](https://github.com/spaghettigus/llm-job-runtime): job limits, a credit ledger and a streaming gateway for long model calls
 
 Let me know if you have anything you want to create!
+-Dillon Augustus Simmons, Ed.D.
