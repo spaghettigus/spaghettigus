@@ -10,6 +10,8 @@ My doctorate is in curriculum and instruction and my research has focused on onl
 - [Try the demo](https://app.rpglms.com/?demo=1): no account needed, AI is off
 - [assessment-evals](https://github.com/spaghettigus/assessment-evals): checks quizzes that an AI wrote, before a student sees them
 - [llm-job-runtime](https://github.com/spaghettigus/llm-job-runtime): runs long AI jobs without losing one or charging anyone twice
+- [rpglms-mcp](https://github.com/spaghettigus/rpglms-mcp): lets a teacher's AI assistant check a course draft before RPGLMS imports it. It isn't hosted yet
+- [hold_still](https://github.com/spaghettigus/hold_still): a Flutter test that fails when something on screen jumps
 
 Let me know if you have anything you want to create: gus@surrealdente.com
 
